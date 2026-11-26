@@ -1,6 +1,6 @@
 cask "linklane" do
-  version "0.2.0"
-  sha256 "37dd067999e96b7d17384a94c92988be02de2e841f780e35fd9121d430871d7b"
+  version "0.3.0"
+  sha256 "c5d1bbc9bfcff431df586cd8e2fde8df81653d193f4f54984147b78143f164c3"
 
   url "https://github.com/estruyf/LinkLane/releases/download/v#{version}/LinkLane_#{version}_aarch64.dmg"
   name "LinkLane"
@@ -19,6 +19,10 @@ cask "linklane" do
   # A bare symbol is a minimum, and every Apple Silicon Mac ships Big Sur or
   # later, so this is the floor the arch line above already implies.
   depends_on macos: :big_sur
+
+  # LinkLane can update itself (Preferences › About), so Homebrew should not
+  # treat a newer bundle than the cask version as out of date.
+  auto_updates true
 
   app "LinkLane.app"
 
