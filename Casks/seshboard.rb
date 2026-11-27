@@ -1,6 +1,6 @@
 cask "seshboard" do
-  version "1.4.0"
-  sha256 "9f87295b17cb503dc265815d224b6e93b52e563d511ce46c2251010e85c9374c"
+  version "1.5.0"
+  sha256 "364121cfad589c372d39b445f8d12d7868f61cf5125fbb09c3de44d8d6e75c7e"
 
   url "https://github.com/estruyf/seshboard/releases/download/v#{version}/Seshboard-#{version}-arm64-mac.zip"
   name "Seshboard"
