@@ -1,6 +1,6 @@
 cask "linklane" do
-  version "0.3.1"
-  sha256 "426bfcf256e75ba6a88dcc00a3f78bab794cc899921219dc435d7c04bb6d6d86"
+  version "0.4.0"
+  sha256 "f3210c04dac37e6c1cf39ffab3101e3660acd9986f3dd9777bd7cab8a1a5e5cd"
 
   url "https://github.com/estruyf/LinkLane/releases/download/v#{version}/LinkLane_#{version}_aarch64.dmg"
   name "LinkLane"
