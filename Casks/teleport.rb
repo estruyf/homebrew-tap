@@ -1,6 +1,6 @@
 cask "teleport" do
-  version "0.3.0"
-  sha256 "3dd98076885ea6efdfe527b6e27cfe3df1e2a43dd12ebf0e5cbc261fe743431c"
+  version "0.3.1"
+  sha256 "74f3e60af49c6dad2aff620e51f3c622ccb0d9958b2d421bc616d4eead7fa0d7"
 
   url "https://github.com/estruyf/teleport/releases/download/v#{version}/Teleport-#{version}-arm64-mac.zip"
   name "Teleport"
