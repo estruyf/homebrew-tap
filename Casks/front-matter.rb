@@ -1,6 +1,6 @@
 cask "front-matter" do
-  version "0.1.0"
-  sha256 "8783ac28d6dfaf9d5951d65f4e907f01c3022b9165a3626ffb802b8832666f9e"
+  version "0.2.0"
+  sha256 "90e4759224bd73468df0f75ad1936a59ef923f189ef9d9c0587091c49053f89e"
 
   url "https://github.com/estruyf/frontmatter-desktop/releases/download/v#{version}/Front-Matter-#{version}-arm64.zip"
   name "Front Matter"
@@ -15,6 +15,7 @@ cask "front-matter" do
   # The app updates itself, so `brew upgrade` leaves it alone, unless it is asked with `--greedy`.
   # macOS 13 is what Electron needs. When that changes (LSMinimumSystemVersion), this has to follow.
   auto_updates true
+  conflicts_with cask: "estruyf/tap/front-matter@beta"
   depends_on arch: :arm64
   depends_on macos: :ventura
 
