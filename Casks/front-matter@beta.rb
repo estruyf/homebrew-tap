@@ -1,6 +1,6 @@
 cask "front-matter@beta" do
-  version "0.2.0-beta.3"
-  sha256 "df613635ea3410b808a136ee21d301dc0fb706e4d2f75e9bafb1af0a29a64fe2"
+  version "0.3.0-beta.1"
+  sha256 "9c85debbf7086113543e6322a9d511091c46c6eee02213d437cdf9fb3f294e07"
 
   url "https://github.com/estruyf/frontmatter-desktop/releases/download/v#{version}/Front-Matter-#{version}-arm64.zip"
   name "Front Matter"
